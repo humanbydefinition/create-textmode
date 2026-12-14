@@ -69,7 +69,7 @@
 	"prettier": "@textmode/lint/prettier",
 	"devDependencies": {
 		"@textmode/build": "^0.4.0",
-		"@textmode/lint": "^0.1.2",
+		"@textmode/lint": "^0.2.0",
 		"@textmode/release": "^0.3.0",
 		"textmode.js": "^0.19.0"
 	}
